@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# VAPID / environment
+.env
+.env.local
+
+# mkcert certificates (не коммитить приватные ключи!)
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

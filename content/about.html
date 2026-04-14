@@ -1,0 +1,62 @@
+<!-- Фрагмент страницы «О приложении» -->
+
+<section>
+  <h2 style="margin-bottom:1rem">О приложении</h2>
+
+  <div class="card" style="margin-bottom:1rem">
+    <h3 style="margin-top:0">📝 Менеджер заметок</h3>
+    <p>
+      Прогрессивное веб-приложение (PWA) для управления личными заметками.
+      Работает офлайн, устанавливается на устройство и отправляет
+      системные push-уведомления с напоминаниями.
+    </p>
+
+    <h4>✨ Возможности</h4>
+    <ul>
+      <li>Создание и удаление заметок (хранятся в <code>localStorage</code>)</li>
+      <li>Полный <strong>офлайн-режим</strong> через Service Worker</li>
+      <li>Установка на рабочий стол / мобильное устройство</li>
+      <li><strong>Push-уведомления</strong> с таймером напоминания</li>
+      <li>Кнопка <em>«Отложить на 5 мин»</em> прямо в системном уведомлении</li>
+      <li><strong>Уведомления реального времени</strong> через WebSocket (Socket.io):
+          при добавлении заметки в одной вкладке — всплывает сообщение во второй</li>
+    </ul>
+
+    <h4>🛠 Технологический стек</h4>
+    <ul>
+      <li><strong>Frontend:</strong> HTML5 · CSS (Chota) · Vanilla JavaScript</li>
+      <li><strong>Backend:</strong> Node.js · Express</li>
+      <li><strong>Real-time:</strong> Socket.io</li>
+      <li><strong>Push:</strong> Web Push API · VAPID · web-push</li>
+      <li><strong>Кэш:</strong> Service Worker (Cache First / Network First)</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-bottom:1rem">
+    <h4 style="margin-top:0">📂 Структура проекта</h4>
+    <pre style="font-size:.82rem;overflow-x:auto;background:#f8f9fa;padding:1rem;border-radius:6px;line-height:1.6"><code>13.18/
+├── index.html        ← App Shell (навигация, каркас)
+├── app.js            ← Логика PWA, заметки, Socket.io, Push
+├── sw.js             ← Service Worker (Cache/Network First, Push)
+├── manifest.json     ← Манифест PWA
+├── server.js         ← Node.js сервер (Express, Socket.io, web-push)
+├── package.json
+├── content/
+│   ├── home.html     ← Фрагмент: форма + список заметок
+│   └── about.html    ← Фрагмент: эта страница
+└── icons/
+    ├── icon-16.svg
+    ├── icon-32.svg
+    ├── icon-192.svg
+    └── icon-512.svg</code></pre>
+  </div>
+
+  <div class="card">
+    <h4 style="margin-top:0">ℹ️ Информация</h4>
+    <p style="margin:0">
+      <strong>Версия:</strong> 1.0.0<br>
+      <strong>Курс:</strong> Практики №13–18 · Fullstack PWA<br>
+      <strong>Стратегии SW:</strong> Cache First (статика), Network First (API)
+    </p>
+  </div>
+</section>

@@ -1,0 +1,58 @@
+<!-- Фрагмент страницы «Главная» (App Shell загружает это динамически) -->
+
+<section>
+  <h2 style="margin-bottom:1rem">Новая заметка</h2>
+
+  <form id="note-form" class="card" novalidate>
+    <div class="form-group">
+      <label for="note-title">Заголовок <span style="color:#e74c3c" aria-hidden="true">*</span></label>
+      <input
+        type="text"
+        id="note-title"
+        name="title"
+        placeholder="Введите заголовок заметки"
+        maxlength="120"
+        required
+        autocomplete="off"
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="note-text">Текст заметки</label>
+      <textarea
+        id="note-text"
+        name="text"
+        rows="4"
+        placeholder="Введите содержание (необязательно)"
+        maxlength="2000"
+      ></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="note-remind">⏰ Напомнить в</label>
+      <input
+        type="datetime-local"
+        id="note-remind"
+        name="remindAt"
+      >
+      <p class="form-hint">
+        Выберите дату и время — придёт системное push-уведомление с кнопкой «Отложить».
+      </p>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-primary">Добавить заметку</button>
+    </div>
+  </form>
+</section>
+
+<section style="margin-top:2rem">
+  <h2 style="margin-bottom:1rem">Мои заметки</h2>
+  <div id="notes-list">
+    <!-- Заметки рендерятся через app.js → renderNotes() -->
+    <div style="text-align:center;padding:2rem 0;color:#aaa">
+      <div style="font-size:2.5rem;margin-bottom:.5rem">📋</div>
+      <p>Нет заметок. Добавьте первую!</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- Maskable background (safe zone: inner 75%) -->
+  <rect width="192" height="192" rx="24" fill="#2b7a78"/>
+
+  <!-- Notebook shadow -->
+  <rect x="52" y="38" width="96" height="118" rx="10" fill="rgba(0,0,0,0.12)" transform="translate(3,3)"/>
+
+  <!-- Notebook body -->
+  <rect x="52" y="38" width="96" height="118" rx="10" fill="white"/>
+
+  <!-- Binding strip -->
+  <rect x="52" y="38" width="22" height="118" rx="7" fill="#17a2b8"/>
+
+  <!-- Binding rings -->
+  <circle cx="63" cy="72"  r="5" fill="#2b7a78"/>
+  <circle cx="63" cy="96"  r="5" fill="#2b7a78"/>
+  <circle cx="63" cy="120" r="5" fill="#2b7a78"/>
+
+  <!-- Text lines -->
+  <rect x="86" y="58"  width="50" height="7" rx="3.5" fill="#2b7a78" opacity=".9"/>
+  <rect x="86" y="74"  width="50" height="6" rx="3"   fill="#ccc"/>
+  <rect x="86" y="87"  width="50" height="6" rx="3"   fill="#ccc"/>
+  <rect x="86" y="100" width="35" height="6" rx="3"   fill="#ccc"/>
+  <rect x="86" y="113" width="44" height="6" rx="3"   fill="#ccc"/>
+  <rect x="86" y="126" width="28" height="6" rx="3"   fill="#ccc"/>
+
+  <!-- Pencil icon (bottom right) -->
+  <g transform="translate(118,118) rotate(-40)">
+    <rect x="-4" y="-18" width="8" height="28" rx="2" fill="#f39c12"/>
+    <polygon points="-4,10 4,10 0,20" fill="#e67e22"/>
+    <rect x="-4" y="-18" width="8" height="6" rx="1" fill="#bdc3c7"/>
+  </g>
+</svg>

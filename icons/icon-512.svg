@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Maskable background -->
+  <rect width="512" height="512" rx="64" fill="#2b7a78"/>
+
+  <!-- Notebook shadow -->
+  <rect x="120" y="90" width="272" height="336" rx="28" fill="rgba(0,0,0,0.12)" transform="translate(8,8)"/>
+
+  <!-- Notebook body -->
+  <rect x="120" y="90" width="272" height="336" rx="28" fill="white"/>
+
+  <!-- Binding strip -->
+  <rect x="120" y="90" width="60" height="336" rx="20" fill="#17a2b8"/>
+
+  <!-- Binding rings -->
+  <circle cx="150" cy="192" r="15" fill="#fff" stroke="#2b7a78" stroke-width="6"/>
+  <circle cx="150" cy="258" r="15" fill="#fff" stroke="#2b7a78" stroke-width="6"/>
+  <circle cx="150" cy="324" r="15" fill="#fff" stroke="#2b7a78" stroke-width="6"/>
+
+  <!-- Title line -->
+  <rect x="202" y="128" width="158" height="20" rx="10" fill="#2b7a78" opacity=".9"/>
+
+  <!-- Content lines -->
+  <rect x="202" y="164" width="158" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="190" width="158" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="216" width="110" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="250" width="158" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="276" width="130" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="302" width="158" height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="328" width="76"  height="14" rx="7" fill="#e0e0e0"/>
+  <rect x="202" y="362" width="140" height="14" rx="7" fill="#e0e0e0"/>
+
+  <!-- Pencil -->
+  <g transform="translate(344,344) rotate(-42)">
+    <rect x="-12" y="-52" width="24" height="76" rx="5" fill="#f39c12"/>
+    <polygon points="-12,24 12,24 0,56" fill="#e67e22"/>
+    <rect x="-12" y="-52" width="24" height="18" rx="4" fill="#bdc3c7"/>
+    <line x1="-12" y1="-4"  x2="12" y2="-4"  stroke="rgba(0,0,0,.1)" stroke-width="2"/>
+  </g>
+</svg>
